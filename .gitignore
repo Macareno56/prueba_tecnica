@@ -1,0 +1,25 @@
+# Build output
+**/bin/
+**/obj/
+
+# Logs
+**/logs/
+*.log
+
+# User-specific files
+*.user
+*.suo
+.vs/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+TestResults/
+coverage/
+
+# NuGet
+*.nupkg
+packages/
